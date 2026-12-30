@@ -1,0 +1,6 @@
+crewai[google-genai]==1.15.56
+crewai-tools==1.15.56
+python-dotenv
+streamlit>=1.57
+pydantic>=2
+reportlab>=4
